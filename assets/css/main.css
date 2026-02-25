@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: "Neucha";
+    src: url("../fonts/Neucha-Regular.ttf");
+}
+
+@font-face {
+    font-family: "SourceSans";
+    src: url("../fonts/SourceSans3.ttf");
+}
+
+html {
+    scroll-behavior: smooth;
+}
